@@ -13,5 +13,5 @@ At BrightLaunchIQ, we're building intelligent solutions for lead qualification, 
 - **GitHub Organization:** [https://github.com/brightlaunchiq](https://github.com/brightlaunchiq)
 
 - **LinkedIn:** [https://www.linkedin.com/company/brightlaunchiq](https://www.linkedin.com/company/brightlaunchiq)
-- 
+  
 Feel free to explore my repositories to see some of my personal projects and contributions, or connect with me to discuss AI, business automation, or anything in between!
