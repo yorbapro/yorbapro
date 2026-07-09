@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi there 👋 I'm YorbaPro!
 
-<!--
-**yorbapro/yorbapro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm the founder behind **BrightLaunchIQ**, an innovative AI-driven platform dedicated to transforming customer service for service-based businesses. My passion lies in leveraging cutting-edge artificial intelligence to solve real-world problems, ensuring businesses never miss a lead and can provide exceptional support 24/7.
 
-Here are some ideas to get you started:
+At BrightLaunchIQ, we're building intelligent solutions for lead qualification, automated appointment booking, and seamless client interactions across various sectors, including HVAC, Plumbing, Medical, and Legal. We empower businesses to focus on their core services while we handle the complexities of customer engagement.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+**Connect with BrightLaunchIQ:**
+
+- **Official Website:** [https://brightlaunchiq.com](https://brightlaunchiq.com)
+
+- **GitHub Organization:** [https://github.com/brightlaunchiq](https://github.com/brightlaunchiq)
+
+- **LinkedIn:** [https://www.linkedin.com/company/brightlaunchiq](https://www.linkedin.com/company/brightlaunchiq)
+- 
+Feel free to explore my repositories to see some of my personal projects and contributions, or connect with me to discuss AI, business automation, or anything in between!
